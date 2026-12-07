@@ -12,7 +12,7 @@ const HTML_LANG = { en: 'en', ms: 'ms', zh: 'zh-Hans', ta: 'ta' };
 const lang = (() => { try { const v = localStorage.getItem(KEY); return v in COLUMN ? v : 'en'; } catch { return 'en'; } })();
 
 const SKIP_TREE = '[translate="no"], script, style, .lang, .brand, .admin, .admin-signin, #ph-editor, #ph-picker, #gh-connect, '
-  + '.footer-cite, .photo-credits, .gc-cats, .chip-country, .active-chip[data-remove="country"], .active-chip[data-remove="q"], .map-table td';
+  + '.photo-credits, .gc-cats, .chip-country, .active-chip[data-remove="country"], .active-chip[data-remove="q"], .map-table td';
 const SKIP_PARENT = '.card-name, .detail-name, .detail-cat, .facts > div:not(:last-child) > dd, .same-meta, .bar-label, .tray-name, '
   + '.cmp-name, .compare-table tbody tr:nth-child(n+4) > td, .everyday-name, .hl-name';
 const ATTRS = ['placeholder', 'aria-label', 'title', 'alt', 'data-tip'];

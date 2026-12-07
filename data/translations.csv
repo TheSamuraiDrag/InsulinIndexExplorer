@@ -8,14 +8,20 @@ Food groups,Kumpulan makanan,食物类别,உணவுக் குழுக்�
 Single foods,Makanan tunggal,单一食物,தனி உணவுகள்
 Mixed meals,Hidangan campuran,混合餐,கலப்பு உணவுகள்
 How to read,Cara membaca,如何解读,எப்படிப் படிப்பது
-About,Perihal,关于,பற்றி
+About,Perihal,关于,தளம் பற்றி
 {x} · Insulin Index Explorer,{x} · Insulin Index Explorer,{x} · Insulin Index Explorer,{x} · Insulin Index Explorer
 Food Explorer,Penjelajah Makanan,食物查询,உணவுத் தேடல்
 How to read the II,Cara membaca II,如何解读 II,II-ஐ எப்படிப் படிப்பது
-About & sources,Perihal & sumber,关于与来源,பற்றியும் மூலங்களும்
+About & sources,Perihal & sumber,关于与来源,தளம் பற்றி & மூலங்கள்
 "{n} foods from {n2} studies, every value shown exactly as published.","{n} makanan daripada {n2} kajian, setiap nilai dipaparkan tepat seperti yang diterbitkan.",来自 {n2} 项研究的 {n} 种食物，每个数值都按原文发表显示。,{n2} ஆய்வுகளிலிருந்து {n} உணவுகள்; ஒவ்வொரு மதிப்பும் வெளியிடப்பட்டபடியே காட்டப்படுகிறது.
 "Data: {x}, {n} entries · Website v{n2}","Data: {x}, {n} entri · Laman web v{n2}",数据：{x}，{n} 条记录 · 网站版本 v{n2},"தரவு: {x}, {n} பதிவுகள் · இணையதளம் v{n2}"
 Admin login,Log masuk admin,管理员登录,நிர்வாகி உள்நுழைவு
+Data source,Sumber data,数据来源,தரவு மூலம்
+Licence,Lesen,许可,உரிமம்
+Data used under,Data digunakan di bawah,数据采用,தரவு:
+Photos,Foto,图片,படங்கள்
+and openly licensed food photos (,dan foto makanan berlesen terbuka (,及开放许可的食物图片 (,மற்றும் திறந்த உரிமம் பெற்ற உணவுப் படங்கள் (
+credits,penghargaan,致谢,நன்றி
 Loading foods…,Memuatkan makanan…,正在加载食物…,உணவுகள் ஏற்றப்படுகின்றன…
 A food-by-food guide · 2023 collectanea,Panduan makanan demi makanan · koleksi 2023,逐一食物指南 · 2023 汇编,ஒவ்வொரு உணவுக்குமான வழிகாட்டி · 2023 தொகுப்பு
 How much insulin does your,Berapa banyak insulin yang diperlukan oleh,你的,உங்கள்
@@ -35,7 +41,7 @@ Browse by food group,Lihat mengikut kumpulan makanan,按食物类别浏览,உ�
 All groups,Semua kumpulan,所有类别,அனைத்துக் குழுக்களும்
 {n} foods · II {x},{n} makanan · II {x},{n} 种食物 · II {x},{n} உணவுகள் · II {x}
 Bread,Roti,面包,ரொட்டி
-Biscuits & Bakes,Biskut & Kuih Bakar,饼干与烘焙食品,பிஸ்கட்டுகளும் வேகவைத்த பண்டங்களும்
+Biscuits & Bakes,Biskut & Kuih Bakar,饼干与烘焙食品,பிஸ்கட்டுகளும் சுட்ட பண்டங்களும்
 "Cereals, Grains & Fibre","Bijirin, Biji-bijian & Serat",谷物、谷类与纤维,"தானியங்கள், தானிய உணவுகள் & நார்ச்சத்து"
 "Rice, Pasta & Noodles","Nasi, Pasta & Mi",米饭、意面与面条,"சோறு, பாஸ்தா & நூடுல்ஸ்"
 Potatoes,Kentang,土豆,உருளைக்கிழங்கு
@@ -81,18 +87,18 @@ Surprising findings,Penemuan yang mengejutkan,意外发现,வியப்பூ
 Swipe through. Tap a card to see the foods.,Leret untuk melihat. Sentuh kad untuk melihat makanannya.,左右滑动浏览。点击卡片查看相关食物。,நகர்த்திப் பாருங்கள். உணவுகளைக் காண ஒரு அட்டையைத் தொடுங்கள்.
 Previous findings,Penemuan sebelumnya,上一个发现,முந்தைய கண்டுபிடிப்புகள்
 Next findings,Penemuan seterusnya,下一个发现,அடுத்த கண்டுபிடிப்புகள்
-Lowest single foods,Makanan tunggal terendah,最低的单一食物,மிகக் குறைந்த தனி உணவுகள்
+Lowest single foods,Makanan tunggal terendah,最低的单一食物,II மிகக் குறைந்த தனி உணவுகள்
 Gin and acacia fibre (Fibregum) both scored II 1.,Gin dan serat akasia (Fibregum) kedua-duanya mencatat II 1.,金酒（Gin）和阿拉伯胶纤维（Fibregum）的 II 都是 1。,"ஜின் (Gin), அகேசியா நார்ச்சத்து (Fibregum) இரண்டும் II 1 பெற்றன."
 See the foods,Lihat makanannya,查看食物,உணவுகளைப் பாருங்கள்
-Highest single food,Makanan tunggal tertinggi,最高的单一食物,மிக அதிக தனி உணவு
+Highest single food,Makanan tunggal tertinggi,最高的单一食物,II மிக அதிகமான தனி உணவு
 Nutricia Karicare Soy infant formula.,Susu formula bayi Nutricia Karicare Soy.,Nutricia Karicare 大豆婴儿配方奶粉。,Nutricia Karicare சோயா குழந்தை ஃபார்முலா.
 Protein & fat foods,Makanan protein & lemak,蛋白质与脂肪类食物,புரத & கொழுப்பு உணவுகள்
 "Chicken, lamb, eggs, tuna, butter and cream fell within a lower range.","Ayam, kambing, telur, tuna, mentega dan krim berada dalam julat yang lebih rendah.",鸡肉、羊肉、鸡蛋、金枪鱼、黄油和奶油落在较低的范围内。,"கோழி, ஆட்டிறைச்சி, முட்டை, சூரை மீன், வெண்ணெய், கிரீம் ஆகியவை குறைந்த வரம்பில் இருந்தன."
 “Healthy” staples,Makanan ruji “sihat”,“健康”主食,“ஆரோக்கியமான” முக்கிய உணவுகள்
 "Skim fat milk, yoghurt, fruits (except avocado), brown rice, wholemeal and sourdough bread, wholegrain cereal, vegetables (except broccoli), honey and oats.","Susu skim, yogurt, buah-buahan (kecuali avokado), nasi perang, roti mil penuh dan roti masam (sourdough), bijirin penuh, sayur-sayuran (kecuali brokoli), madu dan oat.",脱脂牛奶、酸奶、水果（牛油果除外）、糙米、全麦面包和酸种面包、全谷物早餐谷物、蔬菜（西兰花除外）、蜂蜜和燕麦。,"கொழுப்பு நீக்கிய பால், தயிர், பழங்கள் (வெண்ணெய்ப் பழம் தவிர), பழுப்பு அரிசி, முழு கோதுமை மற்றும் புளித்த மாவு ரொட்டி, முழு தானிய உணவு, காய்கறிகள் (ப்ரோக்கோலி தவிர), தேன் மற்றும் ஓட்ஸ்."
-Lowest mixed meal,Hidangan campuran terendah,最低的混合餐,மிகக் குறைந்த கலப்பு உணவு
+Lowest mixed meal,Hidangan campuran terendah,最低的混合餐,II மிகக் குறைந்த கலப்பு உணவு
 "A corn-tortilla taco with potato, watermelon and honey.","Taco tortila jagung dengan kentang, tembikai dan madu.",玉米饼塔可配土豆、西瓜和蜂蜜。,"உருளைக்கிழங்கு, தர்பூசணி, தேனுடன் சோள டார்ட்டிலா டாகோ."
-Highest mixed meal,Hidangan campuran tertinggi,最高的混合餐,மிக அதிக கலப்பு உணவு
+Highest mixed meal,Hidangan campuran tertinggi,最高的混合餐,II மிக அதிகமான கலப்பு உணவு
 "Freshly boiled Sava potatoes with water, tea or coffee.","Kentang Sava yang baru direbus dengan air, teh atau kopi.",新鲜煮熟的 Sava 土豆，配水、茶或咖啡。,"தண்ணீர், தேநீர் அல்லது காபியுடன் புதிதாக வேகவைத்த Sava உருளைக்கிழங்கு."
 Context matters,Konteks penting,要看情境,சூழல் முக்கியம்
 High ≠ bad,Tinggi ≠ buruk,高 ≠ 坏,அதிகம் ≠ கெட்டது
@@ -203,9 +209,9 @@ Surprises,Kejutan,意外发现,வியப்புகள்
 Study tags,Tag kajian,研究标签,ஆய்வுக் குறிச்சொற்கள்
 {n} · What it measures,{n} · Apa yang diukur,{n} · 它测量什么,{n} · அது எதை அளவிடுகிறது
 "A test meal, a reference meal, two hours of blood tests","Satu hidangan ujian, satu hidangan rujukan, dua jam ujian darah",一份测试餐、一份参照餐、两小时验血,"ஒரு சோதனை உணவு, ஒரு குறிப்பு உணவு, இரண்டு மணி நேர இரத்தப் பரிசோதனைகள்"
-Eat the test food,Makan makanan ujian,吃测试食物,சோதனை உணவை உண்ணுங்கள்
+Eat the test food,Makan makanan ujian,吃测试食物,சோதனை உணவை உண்ணுதல்
 Volunteers eat a set portion of the food being tested.,Sukarelawan memakan saiz hidangan yang ditetapkan bagi makanan yang diuji.,受试者吃下一定份量的待测食物。,தன்னார்வலர்கள் சோதிக்கப்படும் உணவின் குறிப்பிட்ட அளவை உண்கிறார்கள்.
-Eat the reference,Makan makanan rujukan,吃参照食物,குறிப்பு உணவை உண்ணுங்கள்
+Eat the reference,Makan makanan rujukan,吃参照食物,குறிப்பு உணவை உண்ணுதல்
 "On another occasion, they eat the reference food: glucose or white bread.","Pada kesempatan lain, mereka memakan makanan rujukan: glukosa atau roti putih.",另一次，他们吃参照食物：葡萄糖或白面包。,"மற்றொரு சமயம், அவர்கள் குறிப்பு உணவை உண்கிறார்கள்: குளுக்கோஸ் அல்லது வெள்ளை ரொட்டி."
 Measure insulin,Ukur insulin,测量胰岛素,இன்சுலினை அளவிடுதல்
 Blood insulin is measured for about 2 hours each time.,Insulin darah diukur selama kira-kira 2 jam setiap kali.,每次测量血液中的胰岛素约 2 小时。,ஒவ்வொரு முறையும் சுமார் 2 மணி நேரம் இரத்த இன்சுலின் அளவிடப்படுகிறது.
@@ -237,7 +243,7 @@ Insulin index (II),Indeks insulin (II),胰岛素指数（II）,இன்சு�
 blood insulin,insulin darah,血胰岛素,இரத்த இன்சுலினை
 "In the GI, carbohydrates drive the value. The II can be affected by carbohydrates, proteins and fat, and by how they are combined, which the GI alone can miss.","Dalam GI, karbohidrat menentukan nilainya. II boleh dipengaruhi oleh karbohidrat, protein dan lemak, serta cara ia digabungkan, sesuatu yang mungkin terlepas jika hanya menggunakan GI.",GI 的数值主要由碳水化合物决定。II 则会受到碳水化合物、蛋白质和脂肪，以及它们组合方式的影响，这些是单看 GI 可能忽略的。,"GI-இல் மதிப்பைத் தீர்மானிப்பது கார்போஹைட்ரேட்டுகள். II-ஐ கார்போஹைட்ரேட்டுகள், புரதங்கள், கொழுப்பு மற்றும் அவை எவ்வாறு இணைக்கப்படுகின்றன என்பவை பாதிக்கலாம்; இதை GI மட்டும் தவறவிடக்கூடும்."
 {n} · The golden rule,{n} · Peraturan emas,{n} · 黄金法则,{n} · தங்க விதி
-"Glucose and bread give different responses. The paper found that “the II value of bread was around 70 and varied between 30 and 140 when glucose was the comparator” (Hendricks et al., 2024). So a number scored against bread can’t be lined up with a number scored against glucose.","Glukosa dan roti memberikan gerak balas yang berbeza. Kertas kajian mendapati bahawa “the II value of bread was around 70 and varied between 30 and 140 when glucose was the comparator” (iaitu nilai II roti adalah sekitar 70 dan berbeza antara 30 hingga 140 apabila glukosa menjadi pembanding) (Hendricks et al., 2024). Jadi nombor yang diukur berbanding roti tidak boleh disejajarkan dengan nombor yang diukur berbanding glukosa.",葡萄糖和面包引起的反应不同。论文发现 “the II value of bread was around 70 and varied between 30 and 140 when glucose was the comparator”（即以葡萄糖为参照时，面包的 II 约为 70，介于 30 至 140 之间；Hendricks 等，2024）。所以以面包为参照的数字，不能和以葡萄糖为参照的数字放在一起比较。,"குளுக்கோஸும் ரொட்டியும் வெவ்வேறு எதிர்வினைகளைத் தருகின்றன. ஆய்வுக் கட்டுரை கண்டறிந்தது: “the II value of bread was around 70 and varied between 30 and 140 when glucose was the comparator” (அதாவது, குளுக்கோஸ் ஒப்பீட்டு உணவாக இருந்தபோது ரொட்டியின் II சுமார் 70; 30 முதல் 140 வரை வேறுபட்டது; Hendricks மற்றும் பலர், 2024). எனவே ரொட்டியுடன் ஒப்பிட்டு அளவிடப்பட்ட எண்ணை குளுக்கோஸுடன் ஒப்பிட்டு அளவிடப்பட்ட எண்ணுடன் வரிசைப்படுத்த முடியாது."
+"Glucose and bread give different responses. The paper found that “the II value of bread was around 70 and varied between 30 and 140 when glucose was the comparator” (Hendricks et al., 2024). So a number scored against bread can’t be lined up with a number scored against glucose.","Glukosa dan roti memberikan gerak balas yang berbeza. Kertas kajian mendapati bahawa “nilai II roti adalah sekitar 70 dan berbeza antara 30 hingga 140 apabila glukosa menjadi pembanding” (Hendricks et al., 2024; terjemahan). Jadi nombor yang diukur berbanding roti tidak boleh disejajarkan dengan nombor yang diukur berbanding glukosa.",葡萄糖和面包引起的反应不同。论文发现：“以葡萄糖为参照时，面包的 II 约为 70，介于 30 至 140 之间”（Hendricks 等，2024；译文）。所以以面包为参照的数字，不能和以葡萄糖为参照的数字放在一起比较。,"குளுக்கோஸும் ரொட்டியும் வெவ்வேறு எதிர்வினைகளைத் தருகின்றன. ஆய்வுக் கட்டுரை கண்டறிந்தது: “குளுக்கோஸ் ஒப்பீட்டு உணவாக இருந்தபோது, ரொட்டியின் II மதிப்பு சுமார் 70; அது 30 முதல் 140 வரை வேறுபட்டது” (Hendricks மற்றும் பலர், 2024; மொழிபெயர்ப்பு). எனவே ரொட்டியுடன் ஒப்பிட்டு அளவிடப்பட்ட எண்ணை குளுக்கோஸுடன் ஒப்பிட்டு அளவிடப்பட்ட எண்ணுடன் வரிசைப்படுத்த முடியாது."
 The II of bread when glucose was the comparator,II roti apabila glukosa menjadi pembanding,以葡萄糖为参照时面包的 II,குளுக்கோஸ் ஒப்பீட்டு உணவாக இருந்தபோது ரொட்டியின் II
 varied between 30 and 140,berbeza antara 30 hingga 140,介于 30 至 140 之间,30 முதல் 140 வரை வேறுபட்டது
 around 70,sekitar 70,约 70,சுமார் 70
@@ -251,7 +257,7 @@ Portion size differs between studies. Check the portion on each food.,Saiz hidan
 "Volunteers differ too, so the same food can score differently in different studies.","Sukarelawan juga berbeza, jadi makanan yang sama boleh mencatat nilai berbeza dalam kajian yang berlainan.",受试者也不同，所以同一种食物在不同研究中的结果可能不同。,தன்னார்வலர்களும் வேறுபடுகிறார்கள்; எனவே ஒரே உணவு வெவ்வேறு ஆய்வுகளில் வெவ்வேறு மதிப்பைப் பெறலாம்.
 {n} · Reading the number,{n} · Membaca nombor,{n} · 解读数字,{n} · எண்ணைப் படித்தல்
 "No labels, just the published number","Tiada label, hanya nombor yang diterbitkan",没有标签，只有原文发表的数字,"குறிச்சொற்கள் இல்லை, வெளியிடப்பட்ட எண் மட்டுமே"
-"The paper describes the II as “the average ratio of the test food’s iAUC against a reference food, and representing that value in percentage” (Hendricks et al., 2024, p. 93). Every II on this site is shown exactly as published.","Kertas kajian menerangkan II sebagai “the average ratio of the test food’s iAUC against a reference food, and representing that value in percentage” (iaitu nisbah purata iAUC makanan ujian berbanding makanan rujukan, dinyatakan dalam peratusan) (Hendricks et al., 2024, m/s 93). Setiap II di laman ini dipaparkan tepat seperti yang diterbitkan.","论文把 II 描述为 “the average ratio of the test food’s iAUC against a reference food, and representing that value in percentage”（即测试食物 iAUC 与参照食物 iAUC 之比的平均值，以百分比表示；Hendricks 等，2024，第 93 页）。本网站的每个 II 都按原文发表显示。","ஆய்வுக் கட்டுரை II-ஐ இவ்வாறு விவரிக்கிறது: “the average ratio of the test food’s iAUC against a reference food, and representing that value in percentage” (அதாவது, குறிப்பு உணவுடன் ஒப்பிட்ட சோதனை உணவின் iAUC-இன் சராசரி விகிதம், சதவீதமாக; Hendricks மற்றும் பலர், 2024, பக். 93). இந்தத் தளத்தில் உள்ள ஒவ்வொரு II-உம் வெளியிடப்பட்டபடியே காட்டப்படுகிறது."
+"The paper describes the II as “the average ratio of the test food’s iAUC against a reference food, and representing that value in percentage” (Hendricks et al., 2024, p. 93). Every II on this site is shown exactly as published.","Kertas kajian menerangkan II sebagai “nisbah purata iAUC makanan ujian berbanding makanan rujukan, dan nilai itu dinyatakan dalam peratusan” (Hendricks et al., 2024, m/s 93; terjemahan). Setiap II di laman ini dipaparkan tepat seperti yang diterbitkan.",论文把 II 描述为“测试食物 iAUC 与参照食物 iAUC 之比的平均值，并以百分比表示”（Hendricks 等，2024，第 93 页；译文）。本网站的每个 II 都按原文发表显示。,"ஆய்வுக் கட்டுரை II-ஐ இவ்வாறு விவரிக்கிறது: “குறிப்பு உணவுடன் ஒப்பிட்ட சோதனை உணவின் iAUC-இன் சராசரி விகிதம்; அந்த மதிப்பு சதவீதமாகக் குறிப்பிடப்படுகிறது” (Hendricks மற்றும் பலர், 2024, பக். 93; மொழிபெயர்ப்பு). இந்தத் தளத்தில் உள்ள ஒவ்வொரு II-உம் வெளியிடப்பட்டபடியே காட்டப்படுகிறது."
 Same tag,Tag sama,标签相同,ஒரே குறிச்சொல்
 "Compare two foods only when both have the same comparator, glucose or bread.","Bandingkan dua makanan hanya apabila kedua-duanya mempunyai pembanding yang sama, glukosa atau roti.",只有当两种食物的参照相同（都是葡萄糖或都是面包）时才比较。,இரண்டு உணவுகளுக்கும் ஒரே ஒப்பீட்டு உணவு (குளுக்கோஸ் அல்லது ரொட்டி) இருந்தால் மட்டுமே ஒப்பிடுங்கள்.
 Higher,Lebih tinggi,较高,அதிகமானது
@@ -316,7 +322,13 @@ Only the first meal was used when several meals were fed in a row,Hanya hidangan
 Three authors extracted the data independently,Tiga pengarang mengekstrak data secara berasingan,由三位作者独立提取数据,மூன்று ஆசிரியர்கள் தனித்தனியாகத் தரவைப் பிரித்தெடுத்தனர்
 The little symbols,Simbol-simbol kecil,那些小符号,சிறிய குறியீடுகள்
 They appear exactly where the paper puts them. Tap one on any food to see what it means.,Simbol ini muncul tepat di tempat yang diletakkan oleh kertas kajian. Sentuh simbol pada mana-mana makanan untuk melihat maksudnya.,它们出现在论文标注的同样位置。点击任意食物上的符号查看含义。,ஆய்வுக் கட்டுரை வைத்த அதே இடங்களில் அவை தோன்றுகின்றன. அதன் பொருளைக் காண எந்த உணவிலும் ஒன்றைத் தொடுங்கள்.
-In the paper: “{x}”,Dalam kertas kajian: “{x}”,论文原文：“{x}”,ஆய்வுக் கட்டுரையில்: “{x}”
+In the paper: “{x}”,Dalam kertas kajian (terjemahan): “{x}”,论文原注（译文）：“{x}”,ஆய்வுக் கட்டுரையில் (மொழிபெயர்ப்பு): “{x}”
+The II value was derived from a supplementary file provided by the corresponding article.,Nilai II diperoleh daripada fail tambahan yang disediakan oleh artikel berkenaan.,该 II 值取自相应文章提供的补充文件。,"II மதிப்பு, தொடர்புடைய கட்டுரை வழங்கிய துணைக் கோப்பிலிருந்து பெறப்பட்டது."
+No BMI given. The corresponding article stated that it followed standard protocol for GI/II study.,BMI tidak diberikan. Artikel berkenaan menyatakan bahawa ia mengikut protokol standard bagi kajian GI/II.,未提供 BMI。相应文章说明其遵循了 GI/II 研究的标准方案。,BMI தரப்படவில்லை. GI/II ஆய்வுக்கான நிலையான நெறிமுறையைப் பின்பற்றியதாகத் தொடர்புடைய கட்டுரை குறிப்பிட்டது.
+"This article has two studies (Study 1 and Study 2) but provided the subject details for both in general. This is Study 2, and there were no subjects detail specific for this study.","Artikel ini mempunyai dua kajian (Kajian 1 dan Kajian 2) tetapi memberikan butiran subjek bagi kedua-duanya secara umum. Ini ialah Kajian 2, dan tiada butiran subjek khusus untuk kajian ini.",该文章包含两项研究（研究 1 和研究 2），但只笼统地提供了两项研究的受试者信息。这是研究 2，没有专门针对这项研究的受试者信息。,"இந்தக் கட்டுரையில் இரண்டு ஆய்வுகள் (ஆய்வு 1, ஆய்வு 2) உள்ளன; ஆனால் இரண்டுக்குமான பங்கேற்பாளர் விவரங்கள் பொதுவாகவே தரப்பட்டன. இது ஆய்வு 2; இந்த ஆய்வுக்கென்று தனியான பங்கேற்பாளர் விவரங்கள் இல்லை."
+II values displayed in this table are the mean II values. The corresponding article reported both the mean and median II values.,Nilai II yang dipaparkan dalam jadual ini ialah nilai II min. Artikel berkenaan melaporkan kedua-dua nilai II min dan median.,本表所列 II 值为 II 平均值。相应文章同时报告了 II 的平均值和中位数。,"இந்த அட்டவணையில் காட்டப்படும் II மதிப்புகள் சராசரி II மதிப்புகள். தொடர்புடைய கட்டுரை சராசரி, இடைநிலை ஆகிய இரண்டு II மதிப்புகளையும் தெரிவித்தது."
+"Abstract mentions nine subjects but stated as 10 in study design (Materials and Methods) without mention of any exclusion or drop out, in the respective article.","Dalam artikel berkenaan, abstrak menyebut sembilan subjek tetapi reka bentuk kajian (Bahan dan Kaedah) menyatakan 10, tanpa menyebut sebarang pengecualian atau penarikan diri.",在相应文章中，摘要提到 9 名受试者，但研究设计（材料与方法）中写的是 10 名，且未提及任何排除或退出情况。,தொடர்புடைய கட்டுரையின் சுருக்கத்தில் ஒன்பது பங்கேற்பாளர்கள் எனக் குறிப்பிடப்பட்டுள்ளது; ஆனால் ஆய்வு வடிவமைப்பில் (பொருட்களும் முறைகளும்) 10 எனக் கூறப்பட்டுள்ளது; யாரும் விலக்கப்பட்டதாகவோ இடையில் விலகியதாகவோ குறிப்பிடப்படவில்லை.
+Newly developed rice variants whose abbreviations were not given in the article.,Varian beras yang baharu dibangunkan; singkatannya tidak diberikan dalam artikel.,新开发的稻米品种，文章中未给出其缩写。,புதிதாக உருவாக்கப்பட்ட அரிசி வகைகள்; அவற்றின் சுருக்கக் குறியீடுகள் கட்டுரையில் தரப்படவில்லை.
 {x} · {n} entries,{x} · {n} entri,{x} · {n} 条,{x} · {n} பதிவுகள்
 {x} · {n} entry,{x} · {n} entri,{x} · {n} 条,{x} · {n} பதிவு
 II column,Lajur II,II 栏,II நெடுவரிசை

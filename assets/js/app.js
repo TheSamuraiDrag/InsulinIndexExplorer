@@ -112,6 +112,26 @@ const onScroll = () => header.classList.toggle('scrolled', window.scrollY > 8);
 window.addEventListener('scroll', onScroll, { passive: true });
 onScroll();
 
+// On laptops, if the menu words don't fit on one line (Malay and Tamil words are longer),
+// switch to the menu button phones use instead of squashing the words onto two lines.
+const headerInner = header.querySelector('.header-inner');
+function fitNav() {
+  const root = document.documentElement;
+  const was = root.classList.contains('nav-compact');
+  root.classList.remove('nav-compact');
+  const compact = window.innerWidth >= 960 && headerInner.scrollWidth > headerInner.clientWidth + 1;
+  root.classList.toggle('nav-compact', compact);
+  if (was && !compact) closeNav();
+}
+let fitQueued = false;
+window.addEventListener('resize', () => {
+  if (fitQueued) return;
+  fitQueued = true;
+  requestAnimationFrame(() => { fitQueued = false; fitNav(); });
+});
+fitNav();
+document.fonts?.ready.then(fitNav);
+
 /* ---------- Boot ---------- */
 
 async function boot() {
@@ -132,6 +152,7 @@ async function boot() {
   if (ver) ver.textContent = `Data: ${SITE.dataSource}, ${data.foods.length} entries · Website v${SITE.version}`;
   loadCounter();
   await initI18n();
+  fitNav();
   wireGlobal();
   setDetailListener((n) => {
     // Keep the open food in the URL on the Explorer so the view can be shared.

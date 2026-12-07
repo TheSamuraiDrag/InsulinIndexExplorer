@@ -136,7 +136,7 @@ p { margin: 0; }
 .nav-list { list-style: none; margin: 0; padding: 0; display: flex; gap: 2px; }
 .nav-list a {
   display: block; padding: 8px 13px; border-radius: 999px; text-decoration: none;
-  color: var(--ink-soft); font-weight: 600; font-size: .92rem; transition: background-color .2s, color .2s;
+  color: var(--ink-soft); font-weight: 600; font-size: .92rem; white-space: nowrap; transition: background-color .2s, color .2s;
 }
 .nav-list a:hover { background: var(--bg-deep); color: var(--ink); }
 .nav-list a[aria-current="page"] { background: var(--ink); color: #fff; }
@@ -166,8 +166,34 @@ p { margin: 0; }
     transition: opacity .22s, transform .3s var(--ease), visibility 0s .3s;
   }
   .nav-open .nav-list { opacity: 1; transform: none; pointer-events: auto; visibility: visible; transition: opacity .22s, transform .3s var(--ease); }
-  .nav-list a { padding: 13px 16px; font-size: 1rem; border-radius: 14px; }
+  .nav-list a { padding: 13px 16px; font-size: 1rem; border-radius: 14px; white-space: normal; }
 }
+
+/* Laptops where the menu words don't fit on one line (longer Malay and Tamil words, or a narrow
+   window): app.js adds .nav-compact and the menu becomes the same button phones use. */
+html.nav-compact .nav-toggle {
+  display: grid; place-items: center; width: 44px; height: 44px; border-radius: 14px;
+  border: 1.5px solid var(--line); background: var(--surface);
+}
+html.nav-compact .nav-toggle-bars, html.nav-compact .nav-toggle-bars::before, html.nav-compact .nav-toggle-bars::after {
+  display: block; width: 18px; height: 2px; border-radius: 2px; background: var(--ink); position: relative;
+  transition: transform .3s var(--ease), opacity .2s;
+}
+html.nav-compact .nav-toggle-bars::before, html.nav-compact .nav-toggle-bars::after { content: ""; position: absolute; left: 0; }
+html.nav-compact .nav-toggle-bars::before { top: -6px; }
+html.nav-compact .nav-toggle-bars::after { top: 6px; }
+html.nav-compact .nav-open .nav-toggle-bars { background: transparent; }
+html.nav-compact .nav-open .nav-toggle-bars::before { transform: translateY(6px) rotate(45deg); }
+html.nav-compact .nav-open .nav-toggle-bars::after { transform: translateY(-6px) rotate(-45deg); }
+html.nav-compact .nav-list {
+  position: fixed; right: max(16px, calc((100vw - 1200px) / 2 + 20px)); top: calc(var(--header-h) + 4px); width: 320px;
+  flex-direction: column; gap: 4px; padding: 10px;
+  background: var(--surface); border-radius: var(--radius); box-shadow: var(--shadow-l);
+  opacity: 0; transform: translateY(-8px) scale(.98); pointer-events: none; visibility: hidden;
+  transition: opacity .22s, transform .3s var(--ease), visibility 0s .3s;
+}
+html.nav-compact .nav-open .nav-list { opacity: 1; transform: none; pointer-events: auto; visibility: visible; transition: opacity .22s, transform .3s var(--ease); }
+html.nav-compact .nav-list a { padding: 13px 16px; font-size: 1rem; border-radius: 14px; white-space: normal; }
 
 /* ---------- Shared bits ---------- */
 
@@ -1354,7 +1380,8 @@ img.act-avatar:not([src]) { visibility: hidden; }
 .report { margin-top: 4px; font-size: .84rem; }
 .report a { color: var(--muted); }
 .lang { position: relative; margin-left: auto; }
-@media (min-width: 960px) { .lang { order: 2; margin-left: 8px; } }
+@media (min-width: 960px) { .lang { order: 2; margin-left: 8px; } .brand { flex-shrink: 0; } }
+html.nav-compact .lang { order: 0; margin-left: auto; }
 .lang-btn { display: inline-flex; align-items: center; gap: 6px; height: 36px; padding: 0 11px 0 10px; border-radius: 999px; border: 1.5px solid var(--line-strong);
   background: var(--surface); font: inherit; font-weight: 750; font-size: .8rem; letter-spacing: .04em; color: var(--ink-soft); cursor: pointer; transition: border-color .15s, color .15s, background .15s; }
 .lang-btn:hover, .lang-btn[aria-expanded="true"] { border-color: var(--ink-soft); color: var(--ink); }
