@@ -1,7 +1,7 @@
 /* ==========================================================================
    Insulin Index Explorer
    Clinical navy look: cool off-white, navy accent, one neutral tint for every food
-   group (no per-group colours), Fraunces for display type and Plus Jakarta Sans for body text.
+   group (no per-group colours), Public Sans for all text.
    ========================================================================== */
 
 :root {
@@ -36,8 +36,8 @@
   --shadow: 0 2px 4px rgba(16, 24, 40, .05), 0 10px 28px rgba(16, 24, 40, .08);
   --shadow-l: 0 8px 20px rgba(16, 24, 40, .08), 0 24px 60px rgba(16, 24, 40, .14);
 
-  --font-display: "Fraunces", Georgia, "Times New Roman", serif;
-  --font-body: "Plus Jakarta Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-body: "Public Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-display: var(--font-body);
 
   --header-h: 64px;
   --ease: cubic-bezier(.22, 1, .36, 1);
@@ -67,8 +67,7 @@ button, input, select { font: inherit; color: inherit; }
 button { cursor: pointer; }
 h1, h2, h3 {
   font-family: var(--font-display);
-  font-variation-settings: "SOFT" 100;
-  font-weight: 650;
+    font-weight: 700;
   line-height: 1.1;
   letter-spacing: -.015em;
   margin: 0;
@@ -108,7 +107,7 @@ p { margin: 0; }
 .btn-soft { background: var(--accent-soft); color: var(--accent-ink); }
 .btn-ghost { background: transparent; border-color: var(--line-strong); color: var(--ink); }
 .btn-ghost:hover { background: var(--surface); border-color: var(--ink-soft); }
-.btn-sm { min-height: 36px; padding: 6px 14px; font-size: .85rem; }
+.btn-sm { min-height: 36px; padding: 6px 14px; font-size: .85rem; max-width: 100%; white-space: normal; text-align: center; }
 .btn-block { width: 100%; }
 .icon-btn {
   display: inline-grid; place-items: center; width: 44px; height: 44px; border-radius: 50%;
@@ -133,8 +132,8 @@ p { margin: 0; }
 .header-inner { height: var(--header-h); display: flex; align-items: center; justify-content: space-between; gap: 16px; }
 .brand { display: inline-flex; align-items: center; gap: 10px; text-decoration: none; color: var(--ink); }
 .brand-mark svg { display: block; filter: drop-shadow(0 3px 6px rgba(31, 90, 150, .3)); }
-.brand-text { font-family: var(--font-display); font-variation-settings: "SOFT" 100; font-weight: 700; font-size: 1.12rem; letter-spacing: -.01em; }
-.brand-text em { font-style: italic; color: var(--accent-ink); font-weight: 600; }
+.brand-text { font-family: var(--font-display); font-weight: 700; font-size: 1.12rem; letter-spacing: -.01em; }
+.brand-text em { font-style: normal; }
 
 .nav-list { list-style: none; margin: 0; padding: 0; display: flex; gap: 2px; }
 .nav-list a {
@@ -289,7 +288,7 @@ html.nav-compact .nav-list a { padding: 13px 16px; font-size: 1rem; border-radiu
 .hero-content { padding-block: 120px 40px; }
 @media (min-width: 720px) { .hero-content { padding-block: 160px 64px; padding-inline: 48px; } }
 .hero-title { font-size: clamp(2.3rem, 7.5vw, 4.4rem); max-width: 15ch; font-weight: 700; text-shadow: 0 2px 24px rgba(0, 0, 0, .25); }
-.hero-title .hl { font-style: italic; color: #A9CDF2; }
+.hero-title .hl { font-style: normal; }
 .hero-lede { max-width: 56ch; margin-top: 14px; font-size: clamp(1rem, 2.4vw, 1.12rem); color: #EEF3F8; }
 
 .hero-search {
@@ -327,7 +326,7 @@ html.nav-compact .nav-list a { padding: 13px 16px; font-size: 1rem; border-radiu
   display: flex; flex-direction: column; align-items: center; padding: 16px 8px; border-radius: var(--radius);
   background: var(--surface); box-shadow: var(--shadow); text-align: center;
 }
-.stat-num { font-family: var(--font-display); font-variation-settings: "SOFT" 100; font-weight: 700; font-size: clamp(1.7rem, 6vw, 2.6rem); line-height: 1; color: var(--accent-ink); font-variant-numeric: tabular-nums; }
+.stat-num { font-family: var(--font-display); font-weight: 700; font-size: clamp(1.7rem, 6vw, 2.6rem); line-height: 1; color: var(--accent-ink); font-variant-numeric: tabular-nums; }
 .stat-label { margin-top: 6px; font-size: .82rem; font-weight: 650; color: var(--muted); text-transform: uppercase; letter-spacing: .08em; }
 
 /* ---------- Home: group strip ---------- */
@@ -399,7 +398,7 @@ html.nav-compact .nav-list a { padding: 13px 16px; font-size: 1rem; border-radiu
 
 /* ---------- Home: tiles ---------- */
 
-.tiles { list-style: none; margin: 0; padding: 0; display: grid; gap: 14px; grid-template-columns: repeat(2, 1fr); }
+.tiles { list-style: none; margin: 0; padding: 0; display: grid; gap: 14px; grid-template-columns: repeat(2, minmax(0, 1fr)); }
 @media (min-width: 860px) { .tiles { grid-template-columns: repeat(3, 1fr); gap: 22px; } }
 .tile {
   position: relative; display: flex; flex-direction: column; height: 100%; border-radius: var(--radius);
@@ -416,7 +415,7 @@ html.nav-compact .nav-list a { padding: 13px 16px; font-size: 1rem; border-radiu
 .tile-media img.loaded { opacity: 1; }
 .tile:hover .tile-media img { transform: scale(1.06); }
 .tile-body { display: flex; flex-direction: column; gap: 3px; padding: 14px 16px 18px; }
-.tile-title { font-family: var(--font-display); font-variation-settings: "SOFT" 100; font-weight: 650; font-size: 1.15rem; line-height: 1.15; }
+.tile-title { font-family: var(--font-display); font-weight: 650; font-size: 1.15rem; line-height: 1.15; overflow-wrap: break-word; }
 .tile-text { color: var(--muted); font-size: .86rem; line-height: 1.4; }
 .tile-arrow {
   position: absolute; top: 12px; right: 12px; display: grid; place-items: center; width: 36px; height: 36px;
@@ -453,7 +452,7 @@ html.nav-compact .nav-list a { padding: 13px 16px; font-size: 1rem; border-radiu
   box-shadow: 0 4px 12px rgba(16, 24, 40, .1); transition: transform .45s var(--ease);
 }
 .finding:hover .finding-pic { transform: scale(1.08); }
-.finding-big { font-family: var(--font-display); font-variation-settings: "SOFT" 100; font-weight: 750; font-size: 2.9rem; line-height: 1; letter-spacing: -.02em; white-space: nowrap; }
+.finding-big { font-family: var(--font-display); font-weight: 750; font-size: 2.9rem; line-height: 1; letter-spacing: -.02em; white-space: nowrap; }
 .finding-big.is-words { font-size: 2.2rem; }
 .finding-text { color: var(--ink-soft); font-size: .92rem; line-height: 1.5; }
 .finding-more { margin-top: auto; padding-top: 6px; font-size: .86rem; font-weight: 750; }
@@ -622,7 +621,7 @@ html.nav-compact .nav-list a { padding: 13px 16px; font-size: 1rem; border-radiu
 }
 .card-score { grid-area: score; display: flex; flex-direction: column; align-items: flex-end; gap: 6px; }
 .ii { display: inline-flex; align-items: baseline; gap: 3px; }
-.ii-num { font-family: var(--font-display); font-variation-settings: "SOFT" 100; font-weight: 750; font-size: 2.3rem; line-height: .95; letter-spacing: -.03em; font-variant-numeric: tabular-nums; }
+.ii-num { font-family: var(--font-display); font-weight: 750; font-size: 2.3rem; line-height: .95; letter-spacing: -.03em; font-variant-numeric: tabular-nums; }
 .ii-unit { font-size: .7rem; font-weight: 800; letter-spacing: .1em; color: var(--muted); }
 .card .meter { grid-area: meter; margin-top: 6px; margin-right: 2px; }
 .card-foot { display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 2px 12px 12px 16px; cursor: pointer; }
@@ -815,7 +814,7 @@ dialog.sheet.closing .sheet-inner { animation: sheet-down .3s ease-in forwards; 
 .site-footer { background: #0F1B2A; color: #DCE3EB; padding-block: 44px calc(96px + env(safe-area-inset-bottom)); margin-top: 24px; }
 .footer-inner { display: grid; gap: 24px; font-size: .9rem; }
 @media (min-width: 860px) { .footer-inner { grid-template-columns: 1fr 1.6fr; gap: 48px; } }
-.footer-title { font-family: var(--font-display); font-variation-settings: "SOFT" 100; font-weight: 700; font-size: 1.3rem; color: #fff; margin-bottom: 8px; }
+.footer-title { font-family: var(--font-display); font-weight: 700; font-size: 1.3rem; color: #fff; margin-bottom: 8px; }
 .footer-about { color: #B9C5D3; }
 .footer-cite p + p { margin-top: 12px; }
 .footer-label { display: block; font-size: .72rem; font-weight: 750; letter-spacing: .1em; text-transform: uppercase; color: #8E9DB0; margin-bottom: 2px; }
@@ -992,7 +991,7 @@ kbd { display: inline-block; min-width: 20px; padding: 1px 6px; border-radius: 6
 .page-hero-content { padding-block: 110px 32px; }
 @media (min-width: 720px) { .page-hero-content { padding: 140px 48px 44px; } }
 .page-hero h1 { font-size: clamp(2.1rem, 6.5vw, 3.6rem); max-width: 18ch; text-shadow: 0 2px 20px rgba(0, 0, 0, .25); }
-.page-hero h1 em { font-style: italic; color: #A9CDF2; }
+.page-hero h1 em { font-style: normal; }
 .page-hero-lede { max-width: 58ch; margin-top: 12px; color: #EEF3F8; font-size: clamp(.98rem, 2.2vw, 1.08rem); }
 .hero-facts { list-style: none; margin: 18px 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
 .hero-facts li { padding: 6px 12px; border-radius: 999px; background: rgba(255, 255, 255, .16); border: 1px solid rgba(255, 255, 255, .28); -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px); font-size: .88rem; }
@@ -1384,7 +1383,7 @@ img.act-avatar:not([src]) { visibility: hidden; }
 .lang { position: relative; margin-left: auto; }
 @media (min-width: 960px) { .lang { order: 2; margin-left: 8px; } .brand { flex-shrink: 0; } }
 html.nav-compact .lang { order: 0; margin-left: auto; }
-.lang-btn { display: inline-flex; align-items: center; gap: 6px; height: 36px; padding: 0 11px 0 10px; border-radius: 999px; border: 1.5px solid var(--line-strong);
+.lang-btn { display: inline-flex; align-items: center; gap: 6px; white-space: nowrap; height: 36px; padding: 0 11px 0 10px; border-radius: 999px; border: 1.5px solid var(--line-strong);
   background: var(--surface); font: inherit; font-weight: 750; font-size: .8rem; letter-spacing: .04em; color: var(--ink-soft); cursor: pointer; transition: border-color .15s, color .15s, background .15s; }
 .lang-btn:hover, .lang-btn[aria-expanded="true"] { border-color: var(--ink-soft); color: var(--ink); }
 .lang-chev { transition: transform .2s ease; opacity: .7; }
@@ -1405,20 +1404,17 @@ html.nav-compact .lang { order: 0; margin-left: auto; }
 @media (prefers-reduced-motion: reduce) { .lang-menu { animation: none; } .lang-chev { transition: none; } }
 /* Chinese: keep the Latin fonts, fall back to good system Chinese fonts. */
 html:lang(zh-Hans) {
-  --font-body: "Plus Jakarta Sans", system-ui, -apple-system, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans SC", "Noto Sans CJK SC", sans-serif;
-  --font-display: "Fraunces", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans SC", "Noto Sans CJK SC", sans-serif;
+  --font-body: "Public Sans", system-ui, -apple-system, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans SC", "Noto Sans CJK SC", sans-serif;
 }
-/* Chinese has no true italic (browsers fake a slant), and thin strokes vanish in pale colours on photos. */
+/* Chinese has no true italic (browsers fake a slant), and thin strokes need a shadow on photos. */
 html:lang(zh-Hans) main em, html:lang(zh-Hans) main i, html:lang(zh-Hans) .sub-row th, html:lang(zh-Hans) .d-note,
 html:lang(zh-Hans) .vs-mid, html:lang(zh-Hans) .chart-none, html:lang(zh-Hans) .act-note { font-style: normal; }
 html:lang(zh-Hans) :is(h1, h2, h3, .hero-title) { letter-spacing: 0; line-height: 1.3; }
 html:lang(zh-Hans) { text-autospace: normal; }
-html:lang(zh-Hans) :is(.hero-title .hl, .page-hero h1 em) { font-style: normal; white-space: nowrap; color: #fff; padding: 0 .06em;
-  background: linear-gradient(transparent 62%, rgba(31, 90, 150, .92) 62%); }
+/* Keep the emphasised Chinese word (e.g. 究竟) on one line. */
+html:lang(zh-Hans) :is(.hero-title .hl, .page-hero h1 em) { white-space: nowrap; }
 html:lang(zh-Hans) :is(.hero-title, .page-hero h1) { text-shadow: 0 1px 3px rgba(0, 0, 0, .55), 0 2px 24px rgba(0, 0, 0, .35); }
 html:lang(zh-Hans) :is(.hero-lede, .page-hero-lede, .hero .eyebrow, .page-hero .eyebrow) { color: #fff; text-shadow: 0 1px 3px rgba(0, 0, 0, .6); }
-/* Italic words lean into the next word: give them a little room. */
-.hero-title .hl, .page-hero h1 em { padding-right: .1em; }
 .lang-name { white-space: nowrap; }
 @media (max-width: 359px) { .lang-btn > svg:first-child { display: none; } .lang-btn { padding: 0 10px; } }
 /* Admin · Visitors */
@@ -1446,13 +1442,10 @@ html:lang(zh-Hans) :is(.hero-lede, .page-hero-lede, .hero .eyebrow, .page-hero .
 /* Tamil: system Tamil fonts. Like Chinese it has no true italic, and letter-spacing can break
    how Tamil letters join, so it is switched off. */
 html:lang(ta) {
-  --font-body: "Plus Jakarta Sans", "Noto Sans Tamil", "Tamil Sangam MN", "Nirmala UI", "Latha", system-ui, sans-serif;
-  --font-display: "Fraunces", "Noto Sans Tamil", "Tamil Sangam MN", "Nirmala UI", "Latha", sans-serif;
+  --font-body: "Public Sans", "Noto Sans Tamil", "Tamil Sangam MN", "Nirmala UI", "Latha", system-ui, sans-serif;
 }
 html:lang(ta) body * { letter-spacing: normal !important; }
 html:lang(ta) main em, html:lang(ta) main i, html:lang(ta) .sub-row th, html:lang(ta) .d-note, html:lang(ta) .vs-mid, html:lang(ta) .chart-none { font-style: normal; }
 html:lang(ta) :is(h1, h2, h3, .hero-title) { line-height: 1.35; overflow-wrap: break-word; }
-html:lang(ta) :is(.hero-title .hl, .page-hero h1 em) { font-style: normal; color: #fff; padding: 0 .06em;
-  background: linear-gradient(transparent 62%, rgba(31, 90, 150, .92) 62%); }
 html:lang(ta) :is(.hero-title, .page-hero h1) { text-shadow: 0 1px 3px rgba(0, 0, 0, .55), 0 2px 24px rgba(0, 0, 0, .35); }
 html:lang(ta) :is(.hero-lede, .page-hero-lede, .hero .eyebrow, .page-hero .eyebrow) { color: #fff; text-shadow: 0 1px 3px rgba(0, 0, 0, .6); }

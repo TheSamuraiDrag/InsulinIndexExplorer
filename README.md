@@ -317,4 +317,4 @@ scripts/build_foods.py   CSV → foods.json, plus the data checks
   gradient instead, so a broken image never appears.
 - **Food photos:** openly licensed photos found through [Openverse](https://openverse.org), mostly
   from Flickr. Each is credited on the About page and under the photo.
-- **Fonts:** Fraunces and Plus Jakarta Sans, from Google Fonts.
+- **Fonts:** Public Sans, from Google Fonts.
