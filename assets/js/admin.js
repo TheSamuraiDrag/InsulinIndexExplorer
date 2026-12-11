@@ -2,7 +2,7 @@
 // Data check: Supplemental Table 1 laid out like the paper's PDF, with automated checks,
 // auto-flagged rows worth a look, and a review checklist (ticks + notes) saved in this browser.
 
-import { esc, marked, footnoteMarker, FOOTNOTES, refTag, groupStyle, toast, foodPic, photoOf } from './ui.js';
+import { esc, marked, footnoteMarker, FOOTNOTES, refTag, toast, foodPic, photoOf } from './ui.js';
 import * as gh from './github.js';
 import { renderPhotos, hasUnpublished, discardAll } from './admin-photos.js';
 import { renderActivity } from './admin-activity.js';
@@ -354,7 +354,7 @@ function renderDataCheck(app, data, params) {
             return `<tr data-cat-row="${esc(c)}">
               <th scope="row"><button type="button" class="link-btn toc-go" data-go="${esc(c)}">${esc(c)}</button></th>
               <td>${rows[0].n}–${rows[rows.length - 1].n}</td><td>${rows.length}</td><td>${PDF_PAGES[c] || '—'}</td>
-              <td><span class="mini-group" style="${groupStyle(g)}">${esc(g.label)}</span></td>
+              <td><span class="mini-group">${esc(g.label)}</span></td>
               <td><span class="toc-prog" data-prog="${esc(c)}"></span></td>
               <td><button type="button" class="btn btn-ghost btn-xs" data-tick-cat="${esc(c)}">Tick all</button></td></tr>`;
           }).join('')}</tbody>
@@ -450,7 +450,7 @@ function renderDataCheck(app, data, params) {
       <td class="c-meal">${esc(f.meal)}</td>
       <td class="c-ii">${esc(f.ii)}${f.iiNote ? footnoteMarker(f.iiNote) : ''}</td>
       ${cell(f, 'subjects')}${cell(f, 'comparator')}${cell(f, 'study')}${cell(f, 'country')}
-      <td class="c-site"><span class="mini-group" style="${groupStyle(g)}">${esc(g.label)}</span> ${refTag(f.ref)}
+      <td class="c-site"><span class="mini-group">${esc(g.label)}</span> ${refTag(f.ref)}
         <span class="admin-photo">${foodPic(f, 'admin-pic')}<span>${photoOf(f) ? esc(photoOf(f).label) : 'No photo'}
           <a href="#/admin?tab=photos&view=foods&q=${esc(f.n)}">Change</a></span></span></td>
       ${notesCell(f)}

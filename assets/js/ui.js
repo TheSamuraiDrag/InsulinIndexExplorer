@@ -52,7 +52,6 @@ export function esc(value) {
   ));
 }
 
-export const groupStyle = (g) => `--g-bg:${g.bg};--g-ink:${g.ink}`;
 
 // Plain text with footnote symbols removed, for labels and search.
 export const plain = (text) => text.replace(/‡|¶|†|\|\|/g, '').replace(/\s+/g, ' ').trim();
@@ -127,7 +126,7 @@ export function meter(value, big = false) {
 export function card(f, index = 0, rank = 0) {
   const g = GROUPS[f.group];
   const on = compareIds.includes(f.n);
-  return `<li class="card" style="${groupStyle(g)};--i:${index % 12}">
+  return `<li class="card" style="--i:${index % 12}">
     <button type="button" class="card-open" data-open="${f.n}">
       ${foodPic(f, 'card-pic')}
       <span class="card-head">
@@ -241,11 +240,11 @@ export function openDetail(n) {
     ${(() => {
       const p = photoOf(f);
       if (!p) {
-        return `<div class="detail-hero" style="${groupStyle(g)}">
+        return `<div class="detail-hero">
           <span class="food-pic no-pic detail-nopic" aria-hidden="true">${ICONS[f.meal === 'SINGLE' ? 'plate' : 'meal']}</span>
           <p class="detail-group">${esc(g.label)}</p></div>`;
       }
-      return `<figure class="detail-photo" style="${groupStyle(g)}">
+      return `<figure class="detail-photo">
         <img src="${p.src}" alt="${esc(`Example photo: ${p.label}`)}" decoding="async">
         <p class="detail-group">${esc(g.label)}</p>
         <figcaption>Photo shows ${esc(p.label.toLowerCase())} in general, not the exact product tested. ${photoCredit(p)}</figcaption>
@@ -365,7 +364,7 @@ function renderTray() {
   tray.hidden = false;
   tray.innerHTML = `
     <div class="tray-items">
-      ${items.map((f) => `<span class="tray-item" style="${groupStyle(GROUPS[f.group])}">
+      ${items.map((f) => `<span class="tray-item">
         ${foodPic(f, 'tray-pic')}
         <span class="tray-name">${esc(plain(f.name))}</span>
         <button type="button" class="tray-x" data-cmp="${f.n}" aria-label="Remove ${esc(plain(f.name))} from compare">✕</button>
@@ -404,7 +403,7 @@ function openCompare() {
       <div class="compare-scroll">
         <table class="compare-table" style="--cols:${items.length}">
           <thead><tr><th scope="col"><span class="sr-only">Detail</span></th>
-            ${items.map((f) => `<th scope="col" style="${groupStyle(GROUPS[f.group])}">
+            ${items.map((f) => `<th scope="col">
               ${foodPic(f, 'cmp-pic')}
               <span class="cmp-name">${marked(f.name, true)}</span>
               <span class="cmp-meter">${meter(f.iiValue)}</span></th>`).join('')}</tr></thead>
@@ -511,8 +510,8 @@ export const dataset = () => DATA;
 
 /* ---------- Page hero (photo banner with gradient fallback) ---------- */
 
-export function pageHero({ eyebrow, title, lede, photo, tone = '#F9D9C8,#F4B79A', extra = '' }) {
-  return `<section class="page-hero" style="--tone:linear-gradient(135deg,${tone})">
+export function pageHero({ eyebrow, title, lede, photo, extra = '' }) {
+  return `<section class="page-hero">
     <div class="page-hero-media" aria-hidden="true">
       ${photo ? `<img data-photo src="${PHOTO(photo)}" alt="" decoding="async">` : ''}
     </div>

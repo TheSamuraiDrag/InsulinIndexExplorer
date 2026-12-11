@@ -26,33 +26,31 @@ PHOTOS_PATH = ROOT / "data" / "photos.json"  # food photos: edited on the Admin 
 
 # The paper's 25 categories are folded into 14 browsing groups for this site.
 # The original category is always kept and shown on each food.
-# Columns: id, label, representative photo type, background colour, ink colour, paper categories.
+# Columns: id, label, representative photo type, paper categories.
+# Every group is drawn in the same colour on the site (no per-group colours).
 GROUPS = [
-    ("bread", "Bread", "white-bread", "#F4E3CB", "#74491B", ["Bread"]),
-    ("bakes", "Biscuits & Bakes", "choc-chip-cookie", "#FCE0CC", "#8E4214",
+    ("bread", "Bread", "white-bread", ["Bread"]),
+    ("bakes", "Biscuits & Bakes", "choc-chip-cookie",
      ["Cookies, Crackers & Biscuits", "Bakery Products (Non-Bread)"]),
-    ("cereals", "Cereals, Grains & Fibre", "muesli", "#EEEDC6", "#5C5A0E",
+    ("cereals", "Cereals, Grains & Fibre", "muesli",
      ["Cereals & Cereal-Based Food", "Non-Rice Grains & Non-Rice Grains Products",
       "Fibre & Fibre-Based Products"]),
-    ("rice", "Rice, Pasta & Noodles", "white-rice", "#E4F0D2", "#42601A",
-     ["Rice & Rice Products", "Pasta & Noodles"]),
-    ("potatoes", "Potatoes", "boiled-potato", "#F8EAC0", "#6F5408", ["Potatoes & Potato-Based Meals"]),
-    ("fruit", "Fruit", "apple", "#FADBE5", "#9A2850", ["Fruits", "Fruit Products"]),
-    ("veg", "Vegetables, Legumes & Nuts", "broccoli", "#D8F0DC", "#24683A",
+    ("rice", "Rice, Pasta & Noodles", "white-rice", ["Rice & Rice Products", "Pasta & Noodles"]),
+    ("potatoes", "Potatoes", "boiled-potato", ["Potatoes & Potato-Based Meals"]),
+    ("fruit", "Fruit", "apple", ["Fruits", "Fruit Products"]),
+    ("veg", "Vegetables, Legumes & Nuts", "broccoli",
      ["Vegetables & Vegetable Products", "Legumes, Pulse Products & Dishes", "Seed / Nut Products"]),
-    ("dairy", "Dairy", "milk", "#D7E8F7", "#24588A", ["Dairy Products"]),
-    ("protein", "Meat, Fish & Eggs", "roast-chicken", "#FADAD5", "#9A2F22",
-     ["Animal Protein, Poultry / Seafood / Meat Meals"]),
-    ("drinks", "Drinks", "orange-juice", "#D3EFEA", "#1B6458", ["Beverages"]),
-    ("snacks", "Snacks & Sweeteners", "chocolate-bar", "#F4DDF2", "#823479", ["Snack Food", "Sweeteners"]),
-    ("meals", "Breakfast, Lunch & Dinner", "lasagne", "#ECE6DF", "#5A4B3E",
+    ("dairy", "Dairy", "milk", ["Dairy Products"]),
+    ("protein", "Meat, Fish & Eggs", "roast-chicken", ["Animal Protein, Poultry / Seafood / Meat Meals"]),
+    ("drinks", "Drinks", "orange-juice", ["Beverages"]),
+    ("snacks", "Snacks & Sweeteners", "chocolate-bar", ["Snack Food", "Sweeteners"]),
+    ("meals", "Breakfast, Lunch & Dinner", "lasagne",
      ["Breakfast / Tea-Time Meals", "Lunch / Dinner Meals (Non-Rice)", "Lunch / Dinner Meals (Rice)"]),
-    ("regional", "Regional & Traditional", "dosa", "#E9DFF7", "#5E3A8E", ["Regional / Traditional Food"]),
-    ("special", "Infant & Nutrition Products", "infant-formula", "#DFE2FA", "#3B4697",
-     ["Infant Formulae / Food",
-      "Nutritional Support Products, Meal Replacement Food, Formulae & Bars"]),
+    ("regional", "Regional & Traditional", "dosa", ["Regional / Traditional Food"]),
+    ("special", "Infant & Nutrition Products", "infant-formula",
+     ["Infant Formulae / Food", "Nutritional Support Products, Meal Replacement Food, Formulae & Bars"]),
 ]
-CATEGORY_TO_GROUP = {c: g[0] for g in GROUPS for c in g[5]}
+CATEGORY_TO_GROUP = {c: g[0] for g in GROUPS for c in g[3]}
 
 def search_key(text):
     text = unicodedata.normalize("NFKD", text)
@@ -92,7 +90,7 @@ def build():
         })
 
     groups = [
-        {"id": g[0], "label": g[1], "photo": g[2], "bg": g[3], "ink": g[4], "categories": g[5]}
+        {"id": g[0], "label": g[1], "photo": g[2], "categories": g[3]}
         for g in GROUPS
     ]
     return rows, {

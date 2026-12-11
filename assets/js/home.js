@@ -1,24 +1,24 @@
 // Home page: hero + search, quick stats, card legend, section tiles and surprising findings.
 
-import { esc, PHOTO, refTag, mealTag, meter, groupStyle, icon, typePic, foodPic } from './ui.js';
+import { esc, PHOTO, refTag, mealTag, meter, icon, typePic, foodPic } from './ui.js';
 
 const TILES = [
-  { href: '#/explorer', title: 'Food Explorer', text: 'Search and filter all 629 foods', photo: 5966434, tone: '#F9D9C8,#F4B79A' },
-  { href: '#/lowest', title: 'Single foods', text: 'Every single food, ranked by II', photo: 557659, tone: '#D8F0DC,#A9DDB4' },
-  { href: '#/groups', title: 'Food groups', text: '14 groups, from bread to dairy', photo: 37321079, tone: '#F8EAC0,#F0D584' },
-  { href: '#/mixed', title: 'Mixed meals', text: 'All 160 meals and food combos', photo: 11873900, tone: '#E9DFF7,#CDB8EE' },
-  { href: '#/guide', title: 'How to read the II', text: 'What the number means, and doesn’t', photo: 4195334, tone: '#D7E8F7,#A9CBEE' },
-  { href: '#/about', title: 'About & sources', text: 'The paper, methods and limits', photo: 8851929, tone: '#FADBE5,#F2AFC4' },
+  { href: '#/explorer', title: 'Food Explorer', text: 'Search and filter all 629 foods', photo: 5966434 },
+  { href: '#/lowest', title: 'Single foods', text: 'Every single food, ranked by II', photo: 557659 },
+  { href: '#/groups', title: 'Food groups', text: '14 groups, from bread to dairy', photo: 37321079 },
+  { href: '#/mixed', title: 'Mixed meals', text: 'All 160 meals and food combos', photo: 11873900 },
+  { href: '#/guide', title: 'How to read the II', text: 'What the number means, and doesn’t', photo: 4195334 },
+  { href: '#/about', title: 'About & sources', text: 'The paper, methods and limits', photo: 8851929 },
 ];
 
 const FINDINGS = [
-  { big: '1', label: 'Lowest single foods', text: 'Gin and acacia fibre (Fibregum) both scored II 1.', href: '#/explorer?sort=asc', photo: 'gin', group: 'drinks' },
-  { big: '209', label: 'Highest single food', text: 'Nutricia Karicare Soy infant formula.', href: '#/explorer?food=374', photo: 'infant-formula', group: 'special' },
-  { big: '2–31', label: 'Protein & fat foods', text: 'Chicken, lamb, eggs, tuna, butter and cream fell within a lower range.', href: '#/explorer?group=protein', photo: 'roast-chicken', group: 'protein' },
-  { big: '37–127', label: '“Healthy” staples', text: 'Skim fat milk, yoghurt, fruits (except avocado), brown rice, wholemeal and sourdough bread, wholegrain cereal, vegetables (except broccoli), honey and oats.', href: '#/explorer?sort=desc', photo: 'brown-rice', group: 'cereals' },
-  { big: '13', label: 'Lowest mixed meal', text: 'A corn-tortilla taco with potato, watermelon and honey.', href: '#/explorer?food=497', photo: 'corn-tortilla', group: 'regional' },
-  { big: '185', label: 'Highest mixed meal', text: 'Freshly boiled Sava potatoes with water, tea or coffee.', href: '#/explorer?food=461', photo: 'boiled-potato', group: 'potatoes' },
-  { big: 'High ≠ bad', label: 'Context matters', text: 'A high II isn’t automatically bad, for example in sports nutrition.', href: '#/explorer?sort=desc', photo: null, group: 'fruit' },
+  { big: '1', label: 'Lowest single foods', text: 'Gin and acacia fibre (Fibregum) both scored II 1.', href: '#/explorer?sort=asc', photo: 'gin' },
+  { big: '209', label: 'Highest single food', text: 'Nutricia Karicare Soy infant formula.', href: '#/explorer?food=374', photo: 'infant-formula' },
+  { big: '2–31', label: 'Protein & fat foods', text: 'Chicken, lamb, eggs, tuna, butter and cream fell within a lower range.', href: '#/explorer?group=protein', photo: 'roast-chicken' },
+  { big: '37–127', label: '“Healthy” staples', text: 'Skim fat milk, yoghurt, fruits (except avocado), brown rice, wholemeal and sourdough bread, wholegrain cereal, vegetables (except broccoli), honey and oats.', href: '#/explorer?sort=desc', photo: 'brown-rice' },
+  { big: '13', label: 'Lowest mixed meal', text: 'A corn-tortilla taco with potato, watermelon and honey.', href: '#/explorer?food=497', photo: 'corn-tortilla' },
+  { big: '185', label: 'Highest mixed meal', text: 'Freshly boiled Sava potatoes with water, tea or coffee.', href: '#/explorer?food=461', photo: 'boiled-potato' },
+  { big: 'High ≠ bad', label: 'Context matters', text: 'A high II isn’t automatically bad, for example in sports nutrition.', href: '#/explorer?sort=desc', photo: null },
 ];
 
 // Everyday foods from one study with one comparator (Bao et al., 2011 [46], glucose),
@@ -28,7 +28,6 @@ const EVERYDAY = ['9', '319', '4', '362', '543', '349', '107', '454'];
 const SUGGEST = ['brown rice', 'milk', 'banana', 'sourdough', 'oats', 'chicken', 'honey'];
 
 export function renderHome(app, data) {
-  const g = Object.fromEntries(data.groups.map((x) => [x.id, x]));
   app.innerHTML = `
   <section class="hero">
     <div class="hero-media" aria-hidden="true">
@@ -67,7 +66,7 @@ export function renderHome(app, data) {
         const vals = items.map((f) => f.iiValue);
         const lo = items.find((f) => f.iiValue === Math.min(...vals)).ii;
         const hi = items.find((f) => f.iiValue === Math.max(...vals)).ii;
-        return `<li><a class="group-tile" href="#/explorer?group=${gr.id}" style="${groupStyle(gr)}">
+        return `<li><a class="group-tile" href="#/explorer?group=${gr.id}">
           ${typePic(gr.photo, 'group-pic', true)}
           <span class="group-name">${esc(gr.label)}</span>
           <span class="group-meta">${items.length} foods · II ${esc(lo)}–${esc(hi)}</span>
@@ -86,7 +85,7 @@ export function renderHome(app, data) {
       </div>
       <ol class="everyday-list">
         ${EVERYDAY.map((n) => data.foods.find((f) => f.n === n)).sort((a, b) => a.iiValue - b.iiValue).map((f) => `
-        <li><button type="button" class="everyday-row" data-open="${f.n}" style="${groupStyle(g[f.group])}">
+        <li><button type="button" class="everyday-row" data-open="${f.n}">
           ${foodPic(f, 'everyday-pic')}
           <span class="everyday-name">${esc(f.name)}</span>
           <span class="everyday-bar"><span class="bar" style="--w:${(f.iiValue / 100) * 100}%"></span></span>
@@ -128,7 +127,7 @@ export function renderHome(app, data) {
       <h2 id="tiles-title">Pick a way in</h2>
     </div>
     <ul class="tiles">
-      ${TILES.map((t) => `<li class="reveal"><a class="tile" href="${t.href}" style="--tone:linear-gradient(135deg,${t.tone})">
+      ${TILES.map((t) => `<li class="reveal"><a class="tile" href="${t.href}">
         <span class="tile-media" aria-hidden="true">
           <img data-photo src="${PHOTO(t.photo, 900)}" alt="" loading="lazy" decoding="async">
         </span>
@@ -146,7 +145,7 @@ export function renderHome(app, data) {
     </div>
     <div class="carousel-wrap">
       <ul class="carousel" tabindex="0" aria-label="Surprising findings, scrolls sideways">
-        ${FINDINGS.map((f) => `<li><a class="finding" href="${f.href}" style="${groupStyle(g[f.group])}">
+        ${FINDINGS.map((f) => `<li><a class="finding" href="${f.href}">
           <span class="finding-top">
             <span class="finding-label">${esc(f.label)}</span>
             ${typePic(f.photo, 'finding-pic')}

@@ -2,7 +2,7 @@
 // reading the number without cut-offs, a median-per-group chart (glucose and bread shown separately),
 // surprising findings and how to read a study tag.
 
-import { esc, pageHero, refTag, median, groupStyle, icon } from './ui.js';
+import { esc, pageHero, refTag, median, icon } from './ui.js';
 
 const fmt = (x) => String(Math.round(x * 1000) / 1000);
 const CHART_MAX = 150;
@@ -96,14 +96,13 @@ function medianChart(data) {
 }
 
 export function renderGuide(app, data) {
-  const g = Object.fromEntries(data.groups.map((x) => [x.id, x]));
   const finds = [
-    ['37–127', 'Foods often recommended for weight or blood-sugar control', 'Skim fat milk, yoghurt, fruits (except avocado), brown rice, wholemeal and sourdough bread, wholegrain cereal, vegetables (except broccoli), honey and oats.', 'cereals'],
-    ['2–31', 'Protein and fat foods', 'Chicken, lamb, eggs, tuna, butter and cream.', 'protein'],
-    ['1', 'Lowest single foods', 'Gin and acacia fibre (Fibregum).', 'drinks'],
-    ['209', 'Highest single food', 'Nutricia Karicare Soy infant formula.', 'special'],
-    ['13', 'Lowest mixed meal', 'A corn-tortilla taco with potato, watermelon and honey.', 'regional'],
-    ['185', 'Highest mixed meal', 'Boiled Sava potatoes with water, tea or coffee.', 'potatoes'],
+    ['37–127', 'Foods often recommended for weight or blood-sugar control', 'Skim fat milk, yoghurt, fruits (except avocado), brown rice, wholemeal and sourdough bread, wholegrain cereal, vegetables (except broccoli), honey and oats.'],
+    ['2–31', 'Protein and fat foods', 'Chicken, lamb, eggs, tuna, butter and cream.'],
+    ['1', 'Lowest single foods', 'Gin and acacia fibre (Fibregum).'],
+    ['209', 'Highest single food', 'Nutricia Karicare Soy infant formula.'],
+    ['13', 'Lowest mixed meal', 'A corn-tortilla taco with potato, watermelon and honey.'],
+    ['185', 'Highest mixed meal', 'Boiled Sava potatoes with water, tea or coffee.'],
   ];
 
   app.innerHTML = `
@@ -111,7 +110,7 @@ export function renderGuide(app, data) {
     eyebrow: 'How to read the II',
     title: 'What the number <em>actually</em> tells you',
     lede: 'Five minutes to read the insulin index like a pro: what it measures, why it isn’t the GI, and the one rule that matters most.',
-    photo: 4195334, tone: '#D7E8F7,#A9CBEE',
+    photo: 4195334,
   })}
 
   <article class="wrap guide">
@@ -180,7 +179,7 @@ export function renderGuide(app, data) {
     <section class="guide-sec" id="g-finds" aria-labelledby="h-finds">
       <p class="eyebrow">6 · Surprises in the data</p>
       <h2 id="h-finds">Not what you might expect</h2>
-      <ul class="finds">${finds.map(([big, label, text, gid]) => `<li class="reveal" style="${groupStyle(g[gid])}">
+      <ul class="finds">${finds.map(([big, label, text]) => `<li class="reveal">
         <span class="finds-big">${esc(big)}</span><span class="finds-label">${esc(label)}</span><span class="finds-text">${esc(text)}</span></li>`).join('')}</ul>
     </section>
 

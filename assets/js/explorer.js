@@ -1,7 +1,7 @@
 // Food Explorer: instant search, filter chips, sort, live count, URL state,
 // progressive card rendering and the detail sheet.
 
-import { card, esc, openDetail, closeSheet, groupStyle, icon } from './ui.js';
+import { card, esc, openDetail, closeSheet, icon } from './ui.js';
 
 const BATCH = 48;
 
@@ -23,7 +23,7 @@ export function renderExplorer(app, data, params, options = {}) {
   const countries = [...new Set(data.foods.map((f) => f.country))].sort((a, b) => a.localeCompare(b));
 
   const options_ = {
-    group: groups.map((g) => ({ v: g.id, label: g.label, style: groupStyle(g) })),
+    group: groups.map((g) => ({ v: g.id, label: g.label })),
     meal: [{ v: 'single', label: 'Single food' }, { v: 'mixed', label: 'Mixed meal' }],
     ref: [{ v: 'glucose', label: 'Glucose' }, { v: 'bread', label: 'Bread' }],
     country: countries.map((c) => ({ v: c, label: c })),
@@ -163,7 +163,7 @@ export function renderExplorer(app, data, params, options = {}) {
         const on = state[key].has(o.v);
         const n = counts[o.v] || 0;
         return `<button type="button" class="chip chip-${key}${n ? '' : ' is-empty'}"
-          data-key="${key}" data-v="${esc(o.v)}" aria-pressed="${on}"${o.style ? ` style="${o.style}"` : ''}>
+          data-key="${key}" data-v="${esc(o.v)}" aria-pressed="${on}">
           <span class="chip-label">${esc(o.label)}</span>
           <span class="chip-n">${n}</span></button>`;
       }).join('');

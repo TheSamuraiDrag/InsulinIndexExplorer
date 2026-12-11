@@ -2,7 +2,7 @@
 // each reference food, with no cut-off) and Mixed meals.
 // Light filters (group, reference food, sort) kept in the URL, cards render progressively.
 
-import { card, esc, groupStyle, pageHero, plain, refTag } from './ui.js';
+import { card, esc, pageHero, plain, refTag } from './ui.js';
 
 const BATCH = 48;
 
@@ -11,7 +11,7 @@ const COLLECTIONS = {
     eyebrow: 'Single foods',
     title: () => 'Every single food, ranked by II',
     lede: 'All single foods, ranked from the lowest II up. There’s no agreed cut-off for “low”, so nothing is left out. Each comparator gets its own ranking, because a number measured against bread can’t be lined up against one measured against glucose.',
-    photo: 557659, tone: '#D8F0DC,#A9DDB4',
+    photo: 557659,
     filter: (f) => f.meal === 'SINGLE',
     explorer: (state) => `#/explorer?meal=single&ref=${state.ref}`,
     ranked: true,
@@ -20,7 +20,7 @@ const COLLECTIONS = {
     eyebrow: 'Mixed meals',
     title: (n) => `All ${n} mixed meals`,
     lede: 'Breakfasts, lunches, dinners and food combinations eaten together. Real meals, so portions and volunteers vary a lot between studies.',
-    photo: 11873900, tone: '#E9DFF7,#CDB8EE',
+    photo: 11873900,
     filter: (f) => f.meal === 'MIXED MEAL',
     explorer: (state) => `#/explorer?meal=mixed${state.ref ? `&ref=${state.ref}` : ''}`,
     highlights: true,
@@ -44,7 +44,7 @@ export function renderCollection(app, data, params, route) {
   const top = groups.map((g) => [g, all.filter((f) => f.group === g.id).length]).sort((a, b) => b[1] - a[1]);
   const sortedAll = [...all].sort((a, b) => a.iiValue - b.iiValue);
 
-  const highlight = (f, label) => `<button type="button" class="hl-card" data-open="${f.n}" style="${groupStyle(data.groups.find((g) => g.id === f.group))}">
+  const highlight = (f, label) => `<button type="button" class="hl-card" data-open="${f.n}">
     <span class="hl-label">${label}</span>
     <span class="hl-ii">${esc(f.ii)}</span>
     <span class="hl-name">${esc(plain(f.name))}</span>
@@ -54,7 +54,7 @@ export function renderCollection(app, data, params, route) {
   app.innerHTML = `
   ${pageHero({
     eyebrow: cfg.eyebrow, title: esc(cfg.title(all.length)), lede: cfg.lede,
-    photo: cfg.photo, tone: cfg.tone,
+    photo: cfg.photo,
     extra: `<ul class="hero-facts">
       <li><strong>${byRef('glucose')}</strong> comparator: glucose</li>
       <li><strong>${byRef('bread')}</strong> comparator: bread</li>
@@ -71,7 +71,7 @@ export function renderCollection(app, data, params, route) {
     <div class="coll-controls">
       <div class="chip-scroll" role="group" aria-label="Food group">
         <button type="button" class="chip" data-g="" aria-pressed="${!state.group}"><span class="chip-label">All groups</span><span class="chip-n" data-n=""></span></button>
-        ${top.map(([g, n]) => `<button type="button" class="chip chip-group" data-g="${g.id}" style="${groupStyle(g)}" aria-pressed="${state.group === g.id}">
+        ${top.map(([g, n]) => `<button type="button" class="chip chip-group" data-g="${g.id}" aria-pressed="${state.group === g.id}">
           <span class="chip-label">${esc(g.label)}</span><span class="chip-n" data-n="${g.id}"></span></button>`).join('')}
       </div>
       <div class="coll-row">
